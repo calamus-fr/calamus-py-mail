@@ -1,0 +1,7 @@
+config.ini
+.venv/
+*.eml
+sent_eml/
+*.pyc
+__pycache__/
+.idea/
